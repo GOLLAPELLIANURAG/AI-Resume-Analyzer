@@ -12,5 +12,12 @@
         "Skills": "Python, SQL, Machine Learning",
         "Education": "",
         "Experience": 1
+    },
+    {
+        "Name": "Anurag",
+        "Email": "anurag@gmail.com",
+        "Skills": "Python, SQL, Machine Learning",
+        "Education": "",
+        "Experience": 1
     }
 ]
